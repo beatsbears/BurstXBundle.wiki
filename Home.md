@@ -7,7 +7,7 @@ The Burst XBundle was created to allow Apple users to install and run the [BRS B
 * Wallet dependency installer
 * Start/Stop wrapper for Burst wallet
 * CPU plotting tool [mjminer fork from k06a](https://github.com/k06a/mjminer)
-* CPU miner [creepMiner](https://github.com/Creepsky/creepMiner)
+* CPU miner [mjminer fork from k06a](https://github.com/k06a/mjminer)
 
 ### Notices
 * While this application bundle includes the Official Burst wallet from the [PoC-Consortium](https://github.com/PoC-Consortium), it is not endorsed or supported by its development team.
