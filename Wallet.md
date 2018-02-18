@@ -23,3 +23,6 @@ If you decide you do not want to keep your local wallet running all the time, yo
 **Note:** If you do not see the **Stop** button on the wallet tab, this likely means that the wallet either is not running or is not installed. See the additional sections here to install or start. 
 
 ## Technical Details
+
+## Wallet Troubleshooting
+Log files are written to `/Users/<username>/Library/Caches/burstxbundle.log`
