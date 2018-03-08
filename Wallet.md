@@ -22,7 +22,13 @@ If you decide you do not want to keep your local wallet running all the time, yo
 
 **Note:** If you do not see the **Stop** button on the wallet tab, this likely means that the wallet either is not running or is not installed. See the additional sections here to install or start. 
 
+## FAQs
+1. Why is my computer working so hard when the wallet is running?
+   - You may notice when running the wallet for the first time, or after not running the wallet for a little while that there is a noticeable increase in cpu usage/fan noise/system slowness. This is due to the wallet attempting to download and process the entire blockchain. Depending on your computer this can be quite intensive and take over a day to fully sync. 
+2. I just sent some Burst from an exchange to my new wallet, why don't I see them in the wallet yet?
+   - If you have not fully synced your local wallet yet (see FAQ 1) any balances for your account will not be correct. Wait until the wallet has fully synced to see your correct balance. You can also check your wallet balance by using a Burst Explorer. I recommend [CryptoGuru Explorer](https://explore.burst.cryptoguru.org). Just type your address in the search field and you should be able to check your balance and transactions. 
+
 ## Technical Details
 
 ## Wallet Troubleshooting
-Log files are written to `/Users/<username>/Library/Caches/burstxbundle.log`
+Log files are written to `/Users/<username>/Library/Caches/BurstXBundle/burstxbundle.log`. They can also easily be accessed under the `Help` menu, which should have a `Burst XBundle Logs` option. If you need to open an issue or are having trouble, please provide these logs.
