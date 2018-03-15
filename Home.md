@@ -26,14 +26,14 @@ _*if you plan on plotting/mining_
 
 ### Development Roadmap
 * Pre-release
-- Add unit testing
-- Improve Error handling and logging
+    * Add unit testing
+    * Improve Error handling and logging
 
 * Post-Release (in no particular order)
-- Replace bootstrap shell scripts with native Swift
-- Allow for upload of blockchain DB
-- BRS wallet upgrades
-- Integrate plot integrity checker
-- Allow for plotting stop/resume
-- Add offline wallet mode
--- Just check transactions & balance for account
+    * Replace bootstrap shell scripts with native Swift
+    * Allow for upload of blockchain DB
+    * BRS wallet upgrades
+    * Integrate plot integrity checker
+    * Allow for plotting stop/resume
+    * Add offline wallet mode
+        * Just check transactions & balance for account
