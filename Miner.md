@@ -30,7 +30,8 @@ After all fields have been completed, simply click the **Start Mining** button t
 To check your mining progress you can click the **Go To Miner** button which will open the creepMiner web console in your default browser. Be aware that any changes made to the miner configuration are not currently saved in Burst XBundle and may be lost or overwritten if you restart the miner. 
 
 ## FAQs
-* tbd
+1. I have already made plots using a different plotter, can I use those?
+    - Sure! Just select the plots by clicking the **file** button. As long as the plots are valid, there should be no problem using them.
 
 ## Mining Troubleshooting
 * Log files are written to `/Users/<username>/Library/Caches/BurstXBundle/burstxbundle.log`. They can also easily be accessed under the `Help` menu, which should have a `Burst XBundle Logs` option. If you need to open an issue or are having trouble, please provide these logs.
