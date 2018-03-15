@@ -6,6 +6,27 @@ The Plotting software used in the Burst XBundle is a fork of the popular [mjmine
 ## Getting Started
 
 ## Start Plotting
+### Selecting Plot File Location
+
+### Wallet ID
+If you have not already set the Numeric Wallet ID in the **Settings** tab, you will need to enter the ID in the **Wallet ID** field in the **Plotting** tab. This should be a 20 digit number. ex. _12953097211892854730_
+
+### Starting Nonce
+If you have not written any plots before, you can leave this as 0. If you already have existing plots you'll want to make this value larger than your previous plots so they are not overlapping. 
+ex. 
+`Plot file 1 = 12953097211892854730_0_4096_4096`
+`Plot file 2 = 12953097211892854730_4097_4096_4096`
+You can learn more about the intricacies of plotting [here](https://burstwiki.org/wiki/Technical_information_to_create_plot_files)
+
+### Mem Usage
+This value will become your stagger size. For user convenience this can be defined in GB. This could should be lower than your total system memory, which is what this field will default to. I recommend doing 50% or less of your system memory so all of your memory is not tied up plotting. ex. Mac has 8GB of RAM, I recommend setting this to 1, 2, or 4 GB.
+
+### Plot Size
+This will become the number of nonces you will create in the plot file. This can be defined in GB of capacity. Once you've picked a location where you would like to plot this field should default to be the remaining space on that drive in GB. I'd recommend setting it slightly lower than this because this plotter tends to do some file size re-adjustment and plotting can fail if the desired file size is larger than the available space. 
+
+### Thread Count
+
+### CPU Mode
 
 ## Plotting Tips
 1. It's best to do a sample, 1GB or so plot to ensure everything is working correctly prior to starting to plot a large drive. 
@@ -17,4 +38,5 @@ The Plotting software used in the Burst XBundle is a fork of the popular [mjmine
    - Yes, you can! But not with this software ;). I recommend asking around the [Burst Mining](https://www.reddit.com/r/burstcoinmining/) subreddit to get additional information about more advanced plotting schemes. 
 
 ## Plotting Troubleshooting
-Log files are written to `/Users/<username>/Library/Caches/BurstXBundle/burstxbundle.log`. They can also easily be accessed under the `Help` menu, which should have a `Burst XBundle Logs` option. If you need to open an issue or are having trouble, please provide these logs.
+* Log files are written to `/Users/<username>/Library/Caches/BurstXBundle/burstxbundle.log`. They can also easily be accessed under the `Help` menu, which should have a `Burst XBundle Logs` option. If you need to open an issue or are having trouble, please provide these logs.
+* Plot specific log files can be found in `/Users/<username>/Library/Application Support/BurstXBundle/xxxxxxxxx.xxxxx.log`. Each of these logs will correspond to a single plotting attempt. ex. _1521085056.09623.log_
