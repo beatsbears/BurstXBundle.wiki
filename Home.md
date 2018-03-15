@@ -29,6 +29,7 @@ _*if you plan on plotting/mining_
     * Add unit testing
     * Improve Error handling and logging
     * Allow for use of pre-existing MariaDB installation and existing blockchain DBs
+    * Cycle logs
 
 * **Post-Release** (in no particular order)
     * Replace bootstrap shell scripts with native Swift
