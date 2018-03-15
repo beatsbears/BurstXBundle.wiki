@@ -27,6 +27,7 @@ Finally you will select your plot files. You can do this by clicking on the **fi
 After all fields have been completed, simply click the **Start Mining** button to start the creepMiner program and start mining!
 
 ## Check Progress
+To check your mining progress you can click the **Go To Miner** button which will open the creepMiner web console in your default browser. Be aware that any changes made to the miner configuration are not currently saved in Burst XBundle and may be lost or overwritten if you restart the miner. 
 
 ## FAQs
 
