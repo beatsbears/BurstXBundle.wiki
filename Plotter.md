@@ -7,6 +7,7 @@ The Plotting software used in the Burst XBundle is a fork of the popular [mjmine
 
 ## Start Plotting
 ### Selecting Plot File Location
+Click the **File** button near the top right corner to select a plot location on your system. You should see a graphic representation of your file path next to the button once you've selected a directory. The Plotter will also find the available space on the drive you've picked and set the **Plot Size** field to that value.
 
 ### Wallet ID
 If you have not already set the Numeric Wallet ID in the **Settings** tab, you will need to enter the ID in the **Wallet ID** field in the **Plotting** tab. This should be a 20 digit number. ex. _12953097211892854730_
@@ -29,8 +30,10 @@ This value will become your stagger size. For user convenience this can be defin
 This will become the number of nonces you will create in the plot file. This can be defined in GB of capacity. Once you've picked a location where you would like to plot this field should default to be the remaining space on that drive in GB. I'd recommend setting it slightly lower than this because this plotter tends to do some file size re-adjustment and plotting can fail if the desired file size is larger than the available space. 
 
 ### Thread Count
+This will be the number of CPU cores you'd like to dedicate to plotting. More cores means quicker plotting, but it will limit your ability to use your computer for other tasks while plotting. This field will default the the total number of cores on your computer. I recommend setting it to half of this or lower if you'd like to use your computer throughout the plotting processes which can be quite lengthy.
 
 ### CPU Mode
+This will allow you to select the CPU mode that the plotter should use when plotting. Not all options will be available for all computers. In terms of speed, AVX2 will be the faster, SSE4 second fastest, and the default mode will be fairly sluggish. If your only option is the _Original_ mode, I'd suggest looking at finding a different computer to plot with as it will likely take quite some time. 
 
 ## Plotting Tips
 1. It's best to do a sample, 1GB or so plot to ensure everything is working correctly prior to starting to plot a large drive. 
