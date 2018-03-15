@@ -24,3 +24,16 @@ _*if you plan on plotting/mining_
 * Development for this wallet is made possible by donations from the community. If the Burst XBundle was useful to you, please consider making a donation [here](https://github.com/beatsbears/BurstXBundle#donate).
 * **You use this software at your own risk**
 
+### Development Roadmap
+* Pre-release
+- Add unit testing
+- Improve Error handling and logging
+
+* Post-Release (in no particular order)
+- Replace bootstrap shell scripts with native Swift
+- Allow for upload of blockchain DB
+- BRS wallet upgrades
+- Integrate plot integrity checker
+- Allow for plotting stop/resume
+- Add offline wallet mode
+-- Just check transactions & balance for account
