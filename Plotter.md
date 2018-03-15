@@ -13,9 +13,13 @@ If you have not already set the Numeric Wallet ID in the **Settings** tab, you w
 
 ### Starting Nonce
 If you have not written any plots before, you can leave this as 0. If you already have existing plots you'll want to make this value larger than your previous plots so they are not overlapping. 
-ex. 
-`Plot file 1 = 12953097211892854730_0_4096_4096`
-`Plot file 2 = 12953097211892854730_4097_4096_4096`
+
+ex.
+
+**Plot file 1** = _12953097211892854730_0_4096_4096_
+
+**Plot file 2** = _12953097211892854730_4097_4096_4096_
+
 You can learn more about the intricacies of plotting [here](https://burstwiki.org/wiki/Technical_information_to_create_plot_files)
 
 ### Mem Usage
