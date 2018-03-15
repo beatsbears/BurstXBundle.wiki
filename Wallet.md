@@ -29,6 +29,9 @@ If you decide you do not want to keep your local wallet running all the time, yo
    - If you have not fully synced your local wallet yet (see FAQ 1) any balances for your account will not be correct. Wait until the wallet has fully synced to see your correct balance. You can also check your wallet balance by using a Burst Explorer. I recommend [CryptoGuru Explorer](https://explore.burst.cryptoguru.org). Just type your address in the search field and you should be able to check your balance and transactions. 
 
 ## Technical Details
+* All wallet/API logic is external to this app. There may be integrations with the wallet API in the future, but as of now, the XBundle is just a simple dependency installer/application launcher for the BRS Wallet.
+* Large installer packages (Java JDK and MariaDB) are excluded from the git repo. In order to be launched programmatically, they need to be signed. They're also over github's file size limit.
+* creepMiner is pre-compiled and also excluded from this git repo. The compilation steps are somewhat complex and error prone and it's easier just to compile a stable build and include it in the zipped application than to try to download and build on user systems.
 
 ## Wallet Troubleshooting
-Log files are written to `/Users/<username>/Library/Caches/BurstXBundle/burstxbundle.log`. They can also easily be accessed under the `Help` menu, which should have a `Burst XBundle Logs` option. If you need to open an issue or are having trouble, please provide these logs.
+* Log files are written to `/Users/<username>/Library/Caches/BurstXBundle/burstxbundle.log`. They can also easily be accessed under the `Help` menu, which should have a `Burst XBundle Logs` option. If you need to open an issue or are having trouble, please provide these logs.
