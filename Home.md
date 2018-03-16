@@ -5,6 +5,8 @@
 ## Overview
 The Burst XBundle was created to allow Apple users to install and run the [BRS Burst Wallet](https://github.com/PoC-Consortium/burstcoin) from the [PoC-Consortium](https://github.com/PoC-Consortium), create plots, and mine Burst, all by installing a single, simple application with an easy to understand graphic interface.
 
+![Wallet Running](https://raw.githubusercontent.com/beatsbears/BurstXBundle/master/Documentation/Images/wallet_running.png)
+
 ## Included Features
 * Wallet dependency installer
 * Start/Stop wrapper for the [Burst wallet](https://github.com/PoC-Consortium/burstcoin)
