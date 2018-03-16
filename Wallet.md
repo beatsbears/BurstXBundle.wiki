@@ -15,7 +15,7 @@ Once all dependencies have been satisfied, the latest version of the BRS wallet 
 ## Starting the Wallet
 When Burst XBundle is started, it will first do a check to ensure the wallet is installed and all dependencies are met. If it detects an issue it will attempt to resolve it by having you reinstall.
 
-Assuming there are no issues and the wallet has been previously installed, Burst XBundle will launch the underlying BRS Wallet software, which will start the local wallet. Once this step has completed, you will be able to click the **Go To Wallet** button on the wallet tab to open the BRS wallet in your default browser. 
+Assuming there are no issues and the wallet has been previously installed, Burst XBundle will launch the underlying BRS Wallet software, which will start the local wallet. Once this step has completed, you will be able to click the **Go To Wallet** button on the wallet tab to open the BRS wallet in your default browser. It's best to wait 10-30 seconds after you've started the wallet before trying to access the web portal, sometimes it takes a few seconds to start up.
 
 ## Stopping the Wallet
 If you decide you do not want to keep your local wallet running all the time, you can click the **Stop** button in the wallet tab. This will interrupt and stop all process associated with running the local wallet.
