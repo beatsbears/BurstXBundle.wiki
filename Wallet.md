@@ -6,6 +6,9 @@ The wallet included in this bundle is the latest version of the Official Burst w
 ## Installing
 Upon startup, Burst XBundle will check to see whether the dependencies required to run the BRS wallet are installed on the target system. If the dependencies are not detected, when you click the **Install** button on the Wallet tab, it will first warn you that it needs to install these dependencies. In order to do so you will be required to enter your account password several times in order to grant Burst XBundle permission to run the installers for these dependencies.
 
+![Wallet Uninstalled](https://raw.githubusercontent.com/beatsbears/BurstXBundle/master/Documentation/Images/wallet_uninstalled.png)
+![Wallet Install](https://raw.githubusercontent.com/beatsbears/BurstXBundle/master/Documentation/Images/wallet_install.png)
+
 Once all dependencies have been satisfied, the latest version of the BRS wallet will be downloaded, installed, and configured. 
 
 ### Required Dependencies
@@ -16,6 +19,9 @@ Once all dependencies have been satisfied, the latest version of the BRS wallet 
 When Burst XBundle is started, it will first do a check to ensure the wallet is installed and all dependencies are met. If it detects an issue it will attempt to resolve it by having you reinstall.
 
 Assuming there are no issues and the wallet has been previously installed, Burst XBundle will launch the underlying BRS Wallet software, which will start the local wallet. Once this step has completed, you will be able to click the **Go To Wallet** button on the wallet tab to open the BRS wallet in your default browser. It's best to wait 10-30 seconds after you've started the wallet before trying to access the web portal, sometimes it takes a few seconds to start up.
+
+![Wallet Offline](https://raw.githubusercontent.com/beatsbears/BurstXBundle/master/Documentation/Images/wallet_installed_offline.png)
+![Wallet Running](https://raw.githubusercontent.com/beatsbears/BurstXBundle/master/Documentation/Images/wallet_running.png)
 
 ## Stopping the Wallet
 If you decide you do not want to keep your local wallet running all the time, you can click the **Stop** button in the wallet tab. This will interrupt and stop all process associated with running the local wallet.
