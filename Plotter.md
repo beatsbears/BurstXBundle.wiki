@@ -40,6 +40,7 @@ This will allow you to select the CPU mode that the plotter should use when plot
 
 ### Start the Plotter
 Finally all you need to do is click the **Start Plotting** button and confirm that the settings you entered are correct. 
+
 ![Plotter Ready](https://raw.githubusercontent.com/beatsbears/BurstXBundle/master/Documentation/Images/plotter_configured.png)
 ![Plotter Confirm](https://raw.githubusercontent.com/beatsbears/BurstXBundle/master/Documentation/Images/plotter_confirm.png)
 
