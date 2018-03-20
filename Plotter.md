@@ -4,6 +4,7 @@
 The Plotting software used in the Burst XBundle is a fork of the popular [mjminer](https://github.com/r-majere/mjminer) plotting/mining software. This fork is provided by [k06a](https://github.com/k06a/mjminer) and has been altered to produce optimized PoC1 format plots. In the future this plotter may be swapped out for a different plotter, or further optimized for macOS plotting. 
 
 ## Getting Started
+Upon opening the Plotter tab, XBundle will check to see whether the plotter has already been installed. If it has not, it will pull the latest mjminer code and compile the plotter for you. You should expect to see "Idle" as the plotter status when you first open the page.
 
 ## Start Plotting
 ### Selecting Plot File Location
