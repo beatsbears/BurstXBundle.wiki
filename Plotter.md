@@ -1,7 +1,9 @@
 # Plotter
 
 ## Overview
-The Plotting software used in the Burst XBundle is a fork of the popular [mjminer](https://github.com/r-majere/mjminer) plotting/mining software. This fork is provided by [k06a](https://github.com/k06a/mjminer) and has been altered to produce optimized PoC1 format plots. In the future this plotter may be swapped out for a different plotter, or further optimized for macOS plotting. 
+The Plotting software used in the Burst XBundle is a fork of the popular [mjminer](https://github.com/r-majere/mjminer) plotting/mining software. This fork is provided by [k06a](https://github.com/k06a/mjminer) and has been altered to produce optimized PoC1 format plots. In the future this plotter may be swapped out for a different plotter, or further optimized for macOS plotting.
+ 
+![Plotter](https://raw.githubusercontent.com/beatsbears/BurstXBundle/master/Documentation/Images/plotter_default.png)
 
 ## Getting Started
 Upon opening the Plotter tab, XBundle will check to see whether the plotter has already been installed. If it has not, it will pull the latest mjminer code and compile the plotter for you. You should expect to see "Idle" as the plotter status when you first open the page.
@@ -35,6 +37,11 @@ This will be the number of CPU cores you'd like to dedicate to plotting. More co
 
 ### CPU Mode
 This will allow you to select the CPU mode that the plotter should use when plotting. Not all options will be available for all computers. In terms of speed, AVX2 will be the faster, SSE4 second fastest, and the default mode will be fairly sluggish. If your only option is the _Original_ mode, I'd suggest looking at finding a different computer to plot with as it will likely take quite some time. 
+
+### Start the Plotter
+Finally all you need to do is click the **Start Plotting** button and confirm that the settings you entered are correct. 
+![Plotter Ready](https://raw.githubusercontent.com/beatsbears/BurstXBundle/master/Documentation/Images/plotter_configured.png)
+![Plotter Confirm](https://raw.githubusercontent.com/beatsbears/BurstXBundle/master/Documentation/Images/plotter_confirm.png)
 
 ## Plotting Tips
 1. It's best to do a sample, 1GB or so plot to ensure everything is working correctly prior to starting to plot a large drive. 
